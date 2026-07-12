@@ -1,0 +1,12 @@
+# ---------------------------------------------------------------------------
+# Report outputs - these list your REAL privileged accounts. Never commit them.
+# ---------------------------------------------------------------------------
+AzurePrivilegedReport_*/
+*.csv
+Summary.txt
+
+# Common local/editor noise
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
